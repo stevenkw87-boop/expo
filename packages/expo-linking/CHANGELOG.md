@@ -10,6 +10,8 @@
 
 ### 🐛 Bug fixes
 
+- Create development deep links from the bundle URL's authority instead of the manifest's `hostUri`
+
 ### 💡 Others
 
 ## 56.0.12 — 2026-05-26
